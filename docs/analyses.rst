@@ -1,15 +1,14 @@
 Analyses
 ========
 
-HEPData provides some level of integration for 12 analysis frameworks: :ref:`Rivet<Rivet section>`,
+HEPData provides some level of integration for 13 analysis frameworks: :ref:`Rivet<Rivet section>`,
 :ref:`MadAnalysis 5<MadAnalysis 5 section>`, :ref:`SModelS<SModelS section>`, :ref:`CheckMATE<CheckMATE section>`,
 :ref:`HackAnalysis<HackAnalysis section>`, :ref:`GAMBIT<GAMBIT section>`, :ref:`Combine<Combine section>`,
-:ref:`ADL/CutLang<ADL/CutLang section>`,
+:ref:`ADL/CutLang<ADL/CutLang section>`, :ref:`Contur<Contur section>`,
 :ref:`pyhf<pyhf section>`, :ref:`HS3<HS3 section>`, :ref:`SimpleAnalysis<SimpleAnalysis section>`
 and :ref:`NUISANCE<NUISANCE section>`.  For :ref:`Rivet<Rivet section>`,
 :ref:`MadAnalysis 5<MadAnalysis 5 section>`, :ref:`SModelS<SModelS section>`, :ref:`CheckMATE<CheckMATE section>`,
-:ref:`HackAnalysis<HackAnalysis section>`, :ref:`GAMBIT<GAMBIT section>`, :ref:`Combine<Combine section>` and
-:ref:`ADL/CutLang<ADL/CutLang section>`,
+:ref:`HackAnalysis<HackAnalysis section>`, :ref:`GAMBIT<GAMBIT section>`, :ref:`Combine<Combine section>`, :ref:`ADL/CutLang<ADL/CutLang section>` and :ref:`Contur<Contur section>`,
 the analysis code is hosted externally, while for :ref:`pyhf<pyhf section>`, :ref:`HS3<HS3 section>` and
 :ref:`NUISANCE<NUISANCE section>`, files are
 stored as additional resources in HEPData itself (attached to a whole submission, not to individual data tables).
@@ -23,6 +22,8 @@ Externally hosted analyses are exposed to HEPData via an :ref:`analyses JSON fil
 For these, a bulk subscription feature means that analysis framework authors can receive automatic HEPData record update notifications if they desire.
 Contact `info@hepdata.net <mailto:info@hepdata.net>`_ to request bulk subscription, giving the email address of the
 HEPData account that you wish notifications to be sent to.
+
+See also the `OpenMAPP Analysis Summary <https://openmapp.gitlab.io/analysis-summary/>`_ described in `arXiv:2612.26379 <https://arxiv.org/abs/2612.26379>`_.
 
 .. contents:: :local:
 
@@ -164,6 +165,17 @@ runtime interpreter) is parsed nightly via a
 `JSON file <https://raw.githubusercontent.com/ADL4HEP/ADL4Reinterpretation/main/analyses.json>`_.  A search query
 `analysis:ADL <https://www.hepdata.net/search?q=analysis:ADL>`_ can be used to find HEPData records
 that have associated ADL implementations.
+
+
+.. _Contur section:
+
+Contur
+------
+
+A list of `measurements used by Contur <https://hepcedar.gitlab.io/contur-webpage/datasets/>`_ is parsed
+nightly from a `Contur JSON file <https://hepcedar.gitlab.io/contur/analyses.json>`_.
+A search query `analysis:Contur <https://www.hepdata.net/search?q=analysis:Contur>`_ can be used to find
+HEPData records for measurements used by Contur.
 
 
 .. _pyhf section:
